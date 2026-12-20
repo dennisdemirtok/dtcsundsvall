@@ -49,6 +49,17 @@ const year = new Date().getFullYear();
     </div>
   </div>
 
+  <div class="wrap">
+    <div class="comse-credit">
+      <div class="comse-brand">
+        <span class="comse-logo">COMSE</span>
+        <a class="comse-link comse-link-mobile" href="https://comse.se" target="_blank" rel="noopener">comse.se <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="comse-text">Sidan är byggd av Comse. Vi bygger webbplatser och hjälper e-handel att växa.</p>
+      <a class="comse-link comse-link-desktop" href="https://comse.se" target="_blank" rel="noopener">comse.se <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+
   <div class="wrap footer-bottom">
     <p>© {year} DTC Sundsvall AB · F-skatt &amp; försäkrade · Org.nr 559145-2353</p>
   </div>
@@ -109,6 +120,75 @@ const year = new Date().getFullYear();
     font-style: normal;
     font-size: 14.5px;
     line-height: 1.9;
+  }
+
+  .comse-credit {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    border: 1px solid var(--line-dark);
+    border-radius: var(--radius);
+    padding: 22px 28px;
+    margin-bottom: 36px;
+  }
+
+  .comse-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-right: 28px;
+    border-right: 1px solid var(--line-dark);
+    flex-shrink: 0;
+  }
+
+  .comse-logo {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    color: var(--paper);
+  }
+
+  .comse-text {
+    margin: 0;
+    font-size: 14.5px;
+    color: rgba(247, 245, 240, .68);
+    flex: 1;
+  }
+
+  .site-footer a.comse-link {
+    font-size: 13.5px;
+    color: rgba(247, 245, 240, .82);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    white-space: nowrap;
+  }
+
+  .site-footer a.comse-link:hover {
+    color: var(--timber);
+  }
+
+  .comse-link-mobile {
+    display: none;
+  }
+
+  @media (max-width: 700px) {
+    .comse-link-desktop {
+      display: none;
+    }
+
+    .comse-link-mobile {
+      display: inline-block;
+    }
+
+    .comse-credit {
+      gap: 20px;
+      padding: 20px 22px;
+    }
+
+    .comse-brand {
+      padding-right: 20px;
+    }
   }
 
   .footer-bottom {
